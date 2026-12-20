@@ -1,0 +1,6 @@
+[data-testid="billboard-minimized"], [data-testid="billboard-image-link"],
+[data-testid*="hpto"], [data-testid="home-ad-card"],
+[data-testid="home-ads-container"], [data-testid*="home-ad-"],
+[data-testid="signup-bar"], #leaderboard-ad-element, #view-billboard-ad,
+.main-leaderboardComponent-container, .sponsor-container,
+.main-topBar-UpgradeButton { display: none !important; }

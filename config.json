@@ -1,0 +1,8 @@
+{
+  "repo": "torsheraa/adpatch",
+  "checkHours": 6,
+  "pollSeconds": 2,
+  "restartSpotifyAfterUpdate": true,
+  "exitGraceSeconds": 15,
+  "startupWaitSeconds": 30
+}
